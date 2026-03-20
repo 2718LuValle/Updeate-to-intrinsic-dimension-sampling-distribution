@@ -1,0 +1,1 @@
+This provides code for assessing the sampling distribution based on resampling delaymaps of the Levina Bickel intrinsic dimension estimate with a set value of k=5 -30 for the nearest neighbor number to average.
